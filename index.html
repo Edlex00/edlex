@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silva's Portfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"/>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,400;0,500;0,600;0,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1 class="Power">POWER</h1>
+            <h1 class="Play">PLAY</h1>
+        </div>
+        <nav class="navigation">
+            <ul>
+                <li class="nav-item">
+                    <a class="nav-link active" href="#Home" id="home-bar">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#About" id="about-bar">About</a>
+                </li>
+               
+                <li class="nav-item">
+                    <a class="nav-link" href="#Contact" id="contact-bar">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="container xl">
+            <div class="row">
+                <div class="col info">
+                    <h1>Edlex Silva</h1>
+                    <h1>I'm a <span class="auto-type"></span></h1>
+                    <p>Unleashing the Power of Knowledge, Code, and Games.</p>
+                    <div class="socialmedia">
+                        <a href="https://www.facebook.com/edlexsilva03//"><i class='bx bxl-facebook-circle' ></i></a>
+                        <a href="https://www.instagram.com/imedlexsilva/"><i class='bx bxl-instagram-alt' ></i></a>
+                        <a href="https://steamcommunity.com/profiles/76561198440012121/"><i class='bx bxl-steam' ></i></a>
+                    </div>
+                    <button id="learn-more-button" type="button" class="more">Learn More</button>
+                </div>
+                <div class="col pic"> 
+                    <img src="egglex.jpg" class="me">
+                </div>
+            </div>
+        </div>
+    </section>
+      
+
+    <section class="aboutme" id="aboutme">
+        <div class="container my-5">
+            <div class="row">
+                <div class="col about1">
+                    <div class="slideshow">
+                      <img src="edlex.jpg" class="slide" />
+                      <img src="silva.jpg" class="slide" />
+                      <img src="hehe.jpg" class="slide" />
+                    </div>
+                  </div>
+                <div class="col about2">
+                    <h1>About Me</h1>
+                    <p>As a dedicated learner, I constantly seek knowledge and enjoy exploring new subjects. Programming is my creative outlet, where I bring ideas to life and tackle real-world challenges. When I'm not coding, you'll find me immersed in the world of gaming, where I can embark on epic adventures, connect with fellow gamers, and hone my strategic thinking skills. These passions shape my unique perspective and drive me to make a positive impact in the digital realm.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" data-tabname="skills">Skills</p>
+                        <p class="tab-links" data-tabname="project">Projects</p>
+                        <p class="tab-links" data-tabname="education">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <div class="progress">
+                            <div class="pro-value1">
+                                <p>HTML / CSS / JAVASCRIPT<span class="text-white float-right">90%</span></p>
+                            </div>
+                        </div>
+    
+                        <div class="progress my-3">
+                            <div class="pro-value2">
+                                <p>C++<span class="text-white float-right">77%</span></p>
+                            </div>
+                        </div>
+    
+                        <div class="progress">
+                            <div class="pro-value3">
+                                <p> JAVA<span class="text-white float-right">82%</span></p>
+                            </div>
+                        </div>
+    
+                        <div class="progress my-3">
+                            <div class="pro-value4">
+                                <p>PHP / MYSQL<span class="text-white float-right">94%</span></p>
+                            </div>
+                        </div>
+
+                        <div class="progress my-3">
+                            <div class="pro-value5">
+                                <p>NETWORKING<span class="text-white float-right">83%</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-contents" id="project">
+                        <ul>
+                            <li><span>Arduino</span><br> <p>RFID Door Lock Scanner</p></li>
+                            <li><span>Web Development</span><br> <p>HopeHaven</p> <p>Dynrax Auto Supply Inventory System</p> </li>
+                            <li><span>App Development</span><br> <p>TriPath Navigator</p></li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Current</span><br> <p>Batangas State University Lipa</p></li>
+                            <li><span>2013-2017</span><br> <p>Secondary Education</p><p>Paranaque National High School Baclaran</p></li>
+                            <li><span>2007-2013</span><br> <p>Primary Education</p><p>Baclaran Elementary School Unit II</p></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section class="contacts" id="contact">
+        <div class="contact">
+            <main class="row1">
+                <section class="col left">
+                    <div class="contactTitle">
+                        <h2>Get In Touch</h2>
+                        <p>If you're interested, message us through:</p>
+                    </div>
+
+                    <div class="contactInfo">
+                        <div class="iconGroup">
+                            <div class="icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="details">
+                                <span>Phone</span>
+                                <span>+63 992 903 5255</span>
+                            </div>
+                        </div>
+    
+                        <div class="iconGroup">
+                            <div class="icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="details">
+                                <span>Email</span>
+                                <span>silvaedlex@gmail.com</span>
+                            </div>
+                        </div>
+    
+                        <div class="iconGroup">
+                            <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="details">
+                                <span>Location</span>
+                                <span>Bagong Pook, Rosario Batangas</span>
+                            </div>
+                        </div>
+    
+                    </div>
+                </section>
+
+                <section class="col right">
+                    <form class="messageForm">
+                        <div class="inputGroup halfWidth">
+                            <textarea required="required" class="small"></textarea>
+                            <label>Your Name</label>
+                          </div>
+                          
+                          <div class="inputGroup halfWidth">
+                            <textarea required="required" class="small"></textarea>
+                            <label>Email</label>
+                          </div>
+                          
+                          <div class="inputGroup fullWidth">
+                            <textarea required="required" class="small"></textarea>
+                            <label>Subject</label>
+                          </div>
+                          
+                          <div class="inputGroup fullWidth">
+                            <textarea required="required"></textarea>
+                            <label>Say Something</label>
+                          </div>
+
+                        <div class="inputGroup fullWidth">
+                            <button>Send Message</button>
+                        </div>
+                    </form>
+                </section>
+            </main>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 POWERPLAY. All rights reserved.</p>
+        </footer>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+
+
+</body>
+</html>
